@@ -1,11 +1,40 @@
 # xq_valid_n.txt
-# 由 make_clash.py 生成，共 78 个节点
+# 由 make_clash.py 生成，共 136 个节点
 mixed-port: 7890
 allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - name: '美国  YouTube@小青科学网'
+  - name: '美国  YouTube@小青科学网_313'
+    udp: true
+    type: vless
+    server: 104.25.245.106
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '德国  YouTube@小青科学网_3'
+    udp: true
+    type: vless
+    server: 170.62.194.101
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '德国  YouTube@小青科学网_21'
     udp: true
     type: vless
     server: 170.62.194.103
@@ -14,13 +43,43 @@ proxies:
     tls: true
     servername: anytype.io
     flow: xtls-rprx-vision
+    client-fingerprint: chrome
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_2'
+  - name: '美国  YouTube@小青科学网_247'
     udp: true
     type: vless
-    server: 170.62.194.104
+    server: cmcc.090227.xyz
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_164'
+    udp: true
+    type: trojan
+    server: bestcdn3.868863.xyz
+    port: 2053
+    password: 028680bb-4438-4884-b512-f35499f14214
+    sni: 17980953446775.206355.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /videomuaawe
+      headers:
+        Host: 17980953446984.206355.xyz
+  - name: '德国  YouTube@小青科学网_9'
+    udp: true
+    type: vless
+    server: 170.62.194.102
     port: 443
     uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
     tls: true
@@ -30,99 +89,22 @@ proxies:
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_21'
+  - name: '未知  YouTube@小青科学网_24'
     udp: true
-    type: vless
-    server: leviko-de3481.shopingggg.ir
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_11'
-    udp: true
-    type: vless
-    server: leviko-de3481.shopingggg.ir
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '德国  YouTube@小青科学网'
-    udp: true
-    type: vless
-    server: 170.62.194.103
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 2083
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981154063195.206355.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /videomuaawe
+      headers:
+        Host: 17981154068020.206355.xyz
   - name: '德国  YouTube@小青科学网_2'
     udp: true
     type: vless
-    server: 170.62.194.101
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_28'
-    udp: true
-    type: vless
-    server: 170.62.194.102
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '荷兰  YouTube@小青科学网_6'
-    udp: true
-    type: vless
-    server: c3c488t.de27.hopnode.icu
-    port: 443
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    tls: true
-    servername: c3c488t.de27.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-      short-id: 755b0495328ac861
-  - name: '美国  YouTube@小青科学网_20'
-    udp: true
-    type: vless
-    server: 170.62.194.101
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '德国  YouTube@小青科学网_7'
-    udp: true
-    type: vless
     server: 170.62.194.104
     port: 443
     uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
@@ -132,19 +114,96 @@ proxies:
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_1'
+  - name: '美国  YouTube@小青科学网_315'
     udp: true
     type: vless
-    server: 170.62.194.102
+    server: quasarzone.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '德国  YouTube@小青科学网_1'
+    udp: true
+    type: vless
+    server: 170.62.194.101
     port: 443
     uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
     tls: true
     servername: anytype.io
     flow: xtls-rprx-vision
+    client-fingerprint: firefox
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: '波兰  YouTube@小青科学网_2'
+  - name: '芬兰  YouTube@小青科学网_11'
+    udp: true
+    type: vless
+    server: fi2.relayhub.icu
+    port: 8443
+    uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+    tls: true
+    servername: fi2.relayhub.icu
+    client-fingerprint: chrome
+    alpn:
+      - h2
+      - http/1.1
+    network: xhttp
+    xhttp-opts:
+      path: /connect
+      host: fi2.relayhub.icu
+      headers:
+        Host: fi2.relayhub.icu
+      mode: packet-up
+  - name: '未知  YouTube@小青科学网_20'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2087
+    password: 028680bb-4438-4884-b512-f35499f14214
+    sni: 17981035735172.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981035739739.682637.xyz
+  - name: '美国  YouTube@小青科学网_277'
+    udp: true
+    type: vless
+    server: 104.18.40.199
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '波兰  YouTube@小青科学网_7'
+    udp: true
+    type: vless
+    server: 212.2.39.52
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - name: '波兰  YouTube@小青科学网'
     udp: true
     type: vless
     server: 212.2.34.190
@@ -157,36 +216,153 @@ proxies:
     reality-opts:
       public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
       short-id: 9efb5271d6c5a1c1
-  - name: '美国  YouTube@小青科学网_46'
+  - name: '美国  YouTube@小青科学网_69'
     udp: true
     type: vless
-    server: 170.62.194.103
+    server: 45.88.183.55
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
     tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
+    servername: bdc5a0t.lt3.h1clayd.click
     client-fingerprint: firefox
     reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_56'
-    udp: true
-    type: vless
-    server: 170.62.194.101
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
   - name: '美国  YouTube@小青科学网_3'
     udp: true
     type: vless
-    server: 170.62.194.101
+    server: leviko-de3481.shopingggg.ir
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_261'
+    udp: true
+    type: vless
+    server: 104.18.40.199
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_268'
+    udp: true
+    type: vless
+    server: www.hltv.org
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_192'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2096
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209202502.206353.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /agrbniuh
+      headers:
+        Host: 17981209207659.206353.xyz
+  - name: '美国  YouTube@小青科学网_241'
+    udp: true
+    type: vless
+    server: 104.19.34.37
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_298'
+    udp: true
+    type: vless
+    server: xx.jimobenpao.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_97'
+    udp: true
+    type: vless
+    server: 172.67.163.224
+    port: 2087
+    uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+    tls: true
+    servername: shshjsidi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: shshjsidi.pages.dev
+  - name: '荷兰  YouTube@小青科学网_16'
+    udp: true
+    type: vless
+    server: 188.164.248.18
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '德国  YouTube@小青科学网_22'
+    udp: true
+    type: vless
+    server: 170.62.194.104
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_16'
+    udp: true
+    type: vless
+    server: leviko-de3481.shopingggg.ir
     port: 443
     uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
     tls: true
@@ -195,32 +371,93 @@ proxies:
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
-  - name: '波兰  YouTube@小青科学网_4'
+  - name: '美国  YouTube@小青科学网_310'
     udp: true
     type: vless
-    server: 195.133.80.217
-    port: 4443
-    uuid: 48802392-206f-44de-85e8-2f5fc88711f7
+    server: 162.159.152.69
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: pl1.alif-proxy.ru
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_301'
+    udp: true
+    type: vless
+    server: icook.hk
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_8'
+    udp: true
+    type: vless
+    server: 170.62.194.101
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
     flow: xtls-rprx-vision
     client-fingerprint: firefox
     reality-opts:
-      public-key: 4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8
-      short-id: 112b9fe2d0fd5089
-  - name: '未知  YouTube@小青科学网_30'
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '未知  YouTube@小青科学网_28'
     udp: true
     type: trojan
     server: 99.cdn.aewe.de
-    port: 2083
+    port: 2096
     password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
-    sni: 17981154069142.168381.xyz
+    sni: 17981209201477.206352.xyz
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /tianboephth
+      path: /agraeabtegrrh
       headers:
-        Host: 17981154063160.168381.xyz
+        Host: 17981209204161.206352.xyz
+  - name: '美国  YouTube@小青科学网_60'
+    udp: true
+    type: vless
+    server: 5.161.18.186
+    port: 443
+    uuid: 3c86ce8d-764e-4268-8271-2b6315919a4c
+    tls: true
+    servername: www.ya.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M
+      short-id: 82ac653a007b1ae8
+  - name: '美国  YouTube@小青科学网_253'
+    udp: true
+    type: vless
+    server: www.price.com.hk
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
   - name: '拉脱维亚  YouTube@小青科学网'
     udp: true
     type: vless
@@ -234,111 +471,54 @@ proxies:
     reality-opts:
       public-key: yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw
       short-id: 3893b2c91ed5b2e3
-  - name: '波兰  YouTube@小青科学网'
+  - name: '美国  YouTube@小青科学网_245'
     udp: true
     type: vless
-    server: pl1.alif-proxy.ru
-    port: 4443
-    uuid: 48802392-206f-44de-85e8-2f5fc88711f7
+    server: cf.0sm.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: pl1.alif-proxy.ru
-    flow: xtls-rprx-vision
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '芬兰  YouTube@小青科学网_4'
+    udp: true
+    type: vless
+    server: 164.5.225.144
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    tls: true
+    servername: a5f590g.nl9.hopnode.icu
     client-fingerprint: chrome
     reality-opts:
-      public-key: 4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8
-      short-id: 112b9fe2d0fd5089
-  - name: '美国  YouTube@小青科学网_206'
-    udp: true
-    type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2053
-    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
-    sni: 17981154069905.206352.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /agraeabtegrrh
-      headers:
-        Host: 17981154068875.206352.xyz
-  - name: '德国  YouTube@小青科学网_6'
+      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+      short-id: fc8e5fe34703dbb7
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 929bd1552ca3
+  - name: '美国  YouTube@小青科学网_257'
     udp: true
     type: vless
-    server: 170.62.194.101
+    server: 104.18.94.238
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
+    servername: xx.jimobenpao.com
     client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '俄罗斯  YouTube@小青科学网_9'
-    udp: true
-    type: vless
-    server: cdn.dobrotogether.fun
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    tls: true
-    servername: cdn.dobrotogether.fun
+    alpn:
+      - http/1.1
     network: ws
     ws-opts:
-      path: /session-ws
+      path: /
       headers:
-        Host: cdn.dobrotogether.fun
-  - name: '日本  YouTube@小青科学网_1'
-    udp: true
-    type: vless
-    server: 176.12.79.55
-    port: 443
-    uuid: 991a2857-4944-42d7-b5da-cd62e102efee
-    tls: true
-    servername: kz2.s812331.shop
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
-      short-id: a42edba9fd083572
-  - name: '未知  YouTube@小青科学网_29'
-    udp: true
-    type: trojan
-    server: 99.cdn.aewe.de
-    port: 2083
-    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
-    sni: 17981154069105.206356.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /dmusicmuaawe
-      headers:
-        Host: 17981154068470.206356.xyz
-  - name: '波兰  YouTube@小青科学网_1'
-    udp: true
-    type: vless
-    server: 212.2.34.190
-    port: 443
-    uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-    tls: true
-    servername: 3f5607t.nl16.dunmore.icu
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-      short-id: 9efb5271d6c5a1c1
-  - name: '未知  YouTube@小青科学网_26'
-    udp: true
-    type: trojan
-    server: 99.cdn.aewe.de
-    port: 2096
-    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
-    sni: 17981154066361.206352.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /agraeabtegrrh
-      headers:
-        Host: 17981154062438.206352.xyz
-  - name: '德国  YouTube@小青科学网_1'
+        Host: xx.jimobenpao.com
+  - name: '德国  YouTube@小青科学网_4'
     udp: true
     type: vless
     server: 170.62.194.104
@@ -351,6 +531,911 @@ proxies:
     reality-opts:
       public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
       short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_40'
+    udp: true
+    type: vless
+    server: 199.19.77.87
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    tls: true
+    servername: a5f590g.nl26.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+      short-id: fc8e5fe34703dbb7
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 929bd1552ca3
+  - name: '美国  YouTube@小青科学网_273'
+    udp: true
+    type: vless
+    server: ct.090227.xyz
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_311'
+    udp: true
+    type: vless
+    server: 104.17.145.43
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_290'
+    udp: true
+    type: vless
+    server: 104.18.47.36
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '未知  YouTube@小青科学网_29'
+    udp: true
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 8443
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204202.206353.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /agrbniuh
+      headers:
+        Host: 17981209209880.206353.xyz
+  - name: '芬兰  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: 164.5.225.144
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - name: '美国  YouTube@小青科学网_283'
+    udp: true
+    type: vless
+    server: 172.64.152.138
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '荷兰  YouTube@小青科学网_2'
+    udp: true
+    type: vless
+    server: 76574ct.nl8.h1clayd.click
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: 76574ct.nl8.h1clayd.click
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+      short-id: 2ca59bdc5121f921
+  - name: '美国  YouTube@小青科学网_275'
+    udp: true
+    type: vless
+    server: 172.64.151.178
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '未知  YouTube@小青科学网_31'
+    udp: true
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 2083
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209201849.206356.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /dmusicmuaawe
+      headers:
+        Host: 17981209201039.206356.xyz
+  - name: node-50
+    udp: true
+    type: vmess
+    server: 40.27.216.51
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+  - name: '荷兰  YouTube@小青科学网_6'
+    udp: true
+    type: vless
+    server: 717252g.nl8.h1clayd.click
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: 717252g.nl8.h1clayd.click
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
+      short-id: d3bd772514c87d28
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 204adda7e3da
+  - name: '荷兰  YouTube@小青科学网_7'
+    udp: true
+    type: vless
+    server: 76574ct.nl8.h1clayd.click
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    servername: 76574ct.nl8.h1clayd.click
+    client-fingerprint: random
+    reality-opts:
+      public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
+      short-id: 2ca59bdc5121f921
+  - name: '荷兰  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: c3c488t.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    tls: true
+    servername: c3c488t.de27.hopnode.icu
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
+      short-id: 755b0495328ac861
+  - name: '美国  YouTube@小青科学网_270'
+    udp: true
+    type: vless
+    server: 172.64.145.110
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '波兰  YouTube@小青科学网_2'
+    udp: true
+    type: vless
+    server: pl1.alif-proxy.ru
+    port: 4443
+    uuid: 48802392-206f-44de-85e8-2f5fc88711f7
+    tls: true
+    servername: pl1.alif-proxy.ru
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8
+      short-id: 112b9fe2d0fd5089
+  - name: '美国  YouTube@小青科学网_291'
+    udp: true
+    type: vless
+    server: 104.18.45.170
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_308'
+    udp: true
+    type: vless
+    server: 172.66.214.132
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_276'
+    udp: true
+    type: vless
+    server: 172.64.156.164
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_105'
+    udp: true
+    type: vless
+    server: 172.67.156.86
+    port: 443
+    uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
+    tls: true
+    servername: shshjsidi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: shshjsidi.pages.dev
+  - name: '西班牙  YouTube@小青科学网_1'
+    udp: true
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - name: '未知  YouTube@小青科学网_27'
+    udp: true
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 2083
+    password: 028680bb-4438-4884-b512-f35499f14214
+    sni: 17981129124473.168381.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /tianboephth
+      headers:
+        Host: 17981129123812.168381.xyz
+  - name: '德国  YouTube@小青科学网_7'
+    udp: true
+    type: vless
+    server: leviko-de3481.shopingggg.ir
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_238'
+    udp: true
+    type: vless
+    server: 172.67.74.177
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_6'
+    udp: true
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_9'
+    udp: true
+    type: vless
+    server: 170.62.194.101
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_2'
+    udp: true
+    type: vless
+    server: leviko-de3481.shopingggg.ir
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_5'
+    udp: true
+    type: vless
+    server: 170.62.194.101
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '德国  YouTube@小青科学网_8'
+    udp: true
+    type: vless
+    server: 170.62.194.103
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: 170.62.194.103
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_10'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2053
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981154069905.206352.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /agraeabtegrrh
+      headers:
+        Host: 17981154068875.206352.xyz
+  - name: '美国  YouTube@小青科学网_246'
+    udp: true
+    type: vless
+    server: cu.090227.xyz
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_185'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2087
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204333.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209207219.682637.xyz
+  - name: '美国  YouTube@小青科学网_190'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2053
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209201110.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209204756.682637.xyz
+  - name: '未知  YouTube@小青科学网'
+    udp: true
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 2083
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981154069142.168381.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /tianboephth
+      headers:
+        Host: 17981154063160.168381.xyz
+  - name: '美国  YouTube@小青科学网_196'
+    udp: true
+    type: trojan
+    server: bestcdn2.868863.xyz
+    port: 2083
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204059.206352.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /agraeabtegrrh
+      headers:
+        Host: 17981209201226.206352.xyz
+  - name: '德国  YouTube@小青科学网_28'
+    udp: true
+    type: vless
+    server: 64.204.147.25
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: '美国  YouTube@小青科学网_191'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2053
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204816.206352.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /agraeabtegrrh
+      headers:
+        Host: 17981209204314.206352.xyz
+  - name: '德国  YouTube@小青科学网_11'
+    udp: true
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_187'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2096
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209209470.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209203661.682637.xyz
+  - name: '荷兰  YouTube@小青科学网_8'
+    udp: true
+    type: vless
+    server: c2a3fcg.de27.hopnode.icu
+    port: 443
+    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    tls: true
+    servername: c2a3fcg.de27.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+      short-id: 54a479e84023e8c0
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 7b9452553f64
+  - name: '美国  YouTube@小青科学网_7'
+    udp: true
+    type: vless
+    server: 170.62.194.103
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_194'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2087
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209207510.206356.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /dmusicmuaawe
+      headers:
+        Host: 17981209201471.206356.xyz
+  - name: '美国  YouTube@小青科学网_4'
+    udp: true
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: node-87
+    udp: true
+    type: vmess
+    server: 57.131.151.126
+    port: 4443
+    uuid: 34542a7b-a4a1-424b-a201-f1a442ebb903
+    alterId: 0
+    cipher: auto
+    tls: false
+  - name: '美国  YouTube@小青科学网_188'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 8443
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209205645.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209208564.682637.xyz
+  - name: '未知  YouTube@小青科学网_30'
+    udp: true
+    type: trojan
+    server: 99.cdn.aewe.de
+    port: 2083
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209208353.206355.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /videomuaawe
+      headers:
+        Host: 17981209202983.206355.xyz
+  - name: '芬兰  YouTube@小青科学网_1'
+    udp: true
+    type: vless
+    server: 6eceedt.tr2.safetunn.shop
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    tls: true
+    servername: 6eceedt.tr2.safetunn.shop
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+      short-id: 35743ad235e9b7aa
+  - name: '美国  YouTube@小青科学网_183'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2087
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209209616.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209202278.682637.xyz
+  - name: '美国  YouTube@小青科学网_29'
+    udp: true
+    type: vless
+    server: 13.141.51.162
+    port: 443
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    tls: true
+    servername: 55661dt.nl9.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: e1fe01eaac657173
+  - name: '波兰  YouTube@小青科学网_4'
+    udp: true
+    type: vless
+    server: 212.2.39.52
+    port: 443
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    tls: true
+    servername: 8d3887t.nl25.h1clayd.shop
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: 3c32e1d148f1b29c
+  - name: '美国  YouTube@小青科学网_39'
+    udp: true
+    type: vless
+    server: 170.62.194.102
+    port: 443
+    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    tls: true
+    servername: anytype.io
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+      short-id: eb3f70d5c2adb308
+  - name: '美国  YouTube@小青科学网_42'
+    udp: true
+    type: vless
+    server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+    port: 443
+    uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+    tls: true
+    servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+    network: ws
+    ws-opts:
+      path: /vless
+      headers:
+        Host: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  - name: '波兰  YouTube@小青科学网_3'
+    udp: true
+    type: vless
+    server: 212.2.34.190
+    port: 443
+    uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+    tls: true
+    servername: 3f5607t.nl16.dunmore.icu
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+      short-id: 9efb5271d6c5a1c1
+  - name: '日本  YouTube@小青科学网_2'
+    udp: true
+    type: vless
+    server: 207.65.189.9
+    port: 443
+    uuid: 57715fc4-f787-4e90-9eb2-53fa515fbf37
+    tls: true
+    servername: spsudu.pages.dev
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: spsudu.pages.dev
+  - name: '美国  YouTube@小青科学网_198'
+    udp: true
+    type: trojan
+    server: bestcdn2.868863.xyz
+    port: 2096
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204245.206355.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /videomuaawe
+      headers:
+        Host: 17981209205935.206355.xyz
+  - name: '芬兰  YouTube@小青科学网_3'
+    udp: true
+    type: vless
+    server: 6eceedt.tr2.safetunn.shop
+    port: 443
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    tls: true
+    servername: 6eceedt.tr2.safetunn.shop
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
+      short-id: 35743ad235e9b7aa
+  - name: '美国  YouTube@小青科学网_259'
+    udp: true
+    type: vless
+    server: 104.17.157.168
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_186'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 2087
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209209884.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209202703.682637.xyz
+  - name: '美国  YouTube@小青科学网_195'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2087
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209204887.168381.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /tianboephth
+      headers:
+        Host: 17981209201465.168381.xyz
+  - name: '美国  YouTube@小青科学网_19'
+    udp: true
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    tls: true
+    servername: cdn.dobrotogether.fun
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /session-ws
+  - name: '巴西  YouTube@小青科学网_5'
+    udp: true
+    type: vless
+    server: 151.244.213.52
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+  - name: '西班牙  YouTube@小青科学网_2'
+    udp: true
+    type: vless
+    server: 196.196.148.227
+    port: 443
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    tls: true
+    servername: 6d0d3ct.se5.h1clayd.shop
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+  - name: node-106
+    udp: true
+    type: vmess
+    server: 64.204.147.251
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - name: '美国  YouTube@小青科学网_11'
+    udp: true
+    type: vless
+    server: 201.34.142.108
+    port: 443
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    tls: true
+    servername: 201.34.142.108
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/nlrelay01/
+      mode: auto
+  - name: node-108
+    udp: true
+    type: vmess
+    server: 188.208.48.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    servername: xmfhlpy.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+  - name: '美国  YouTube@小青科学网_289'
+    udp: true
+    type: vless
+    server: www.hubspot.com
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_189'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 8443
+    password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
+    sni: 17981209203910.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17981209208767.682637.xyz
   - name: '荷兰  YouTube@小青科学网_1'
     udp: true
     type: vless
@@ -367,18 +1452,142 @@ proxies:
     xhttp-opts:
       path: /0616f2d729aa
       mode: auto
-  - name: '芬兰  YouTube@小青科学网'
+  - name: '俄罗斯  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: cdn.dobrotogether.fun
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    tls: true
+    servername: cdn.dobrotogether.fun
+    network: ws
+    ws-opts:
+      path: /session-ws
+      headers:
+        Host: cdn.dobrotogether.fun
+  - name: '美国  YouTube@小青科学网_157'
+    udp: true
+    type: vless
+    server: 199.19.77.70
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    servername: da1c91t.es2.hopnode.icu
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+      short-id: 495b02e4ce9bacd3
+  - name: '俄罗斯  YouTube@小青科学网_5'
+    udp: true
+    type: vless
+    server: cdn.playremote.stream
+    port: 443
+    uuid: 00000000-0000-0001-0000-000000000000
+    tls: true
+    servername: cdn.playremote.stream
+    client-fingerprint: chrome
+    alpn:
+      - http/1.1
+    network: ws
+    ws-opts:
+      path: /session-ws
+      headers:
+        Host: cdn.playremote.stream
+  - name: '美国  YouTube@小青科学网_114'
+    udp: true
+    type: vless
+    server: 104.18.190.52
+    port: 8443
+    uuid: 8895be79-9817-4011-b81a-14a35a3d328e
+    tls: true
+    servername: wallweb-boi.pages.dev
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: wallweb-boi.pages.dev
+  - name: '美国  YouTube@小青科学网_123'
+    udp: true
+    type: vless
+    server: 104.18.190.52
+    port: 8443
+    uuid: 8895be79-9817-4011-b81a-14a35a3d328e
+    tls: true
+    servername: wallweb-boi.pages.dev
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: wallweb-boi.pages.dev
+  - name: '美国  YouTube@小青科学网_165'
+    udp: true
+    type: trojan
+    server: bestcdn1.868863.xyz
+    port: 2087
+    password: 028680bb-4438-4884-b512-f35499f14214
+    sni: 17980953443625.206355.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /videomuaawe
+      headers:
+        Host: 17980953441892.206355.xyz
+  - name: '日本  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: 176.12.79.55
+    port: 443
+    uuid: 991a2857-4944-42d7-b5da-cd62e102efee
+    tls: true
+    servername: kz2.s812331.shop
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cCE65Z0VkOJlarZKjp-CnBB7p9G0KOGxV9u6dFex8As
+      short-id: a42edba9fd083572
+  - name: '荷兰  YouTube@小青科学网_5'
+    udp: true
+    type: vless
+    server: 196.196.148.187
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    servername: 33999at.de22.hopnode.icu
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    reality-opts:
+      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+      short-id: 217d9020b82aa769
+  - name: '芬兰  YouTube@小青科学网_5'
     udp: true
     type: vless
     server: 164.5.225.144
     port: 443
     uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
     tls: true
-    servername: 55661dt.nl9.hopnode.icu
+    servername: ba59b8x.nl9.hopnode.icu
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+      short-id: 316b961d2852d759
+    network: xhttp
+    xhttp-opts:
+      path: /62dd00a41072
+  - name: '韩国  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: 52.79.221.119
+    port: 443
+    uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    tls: true
+    servername: c0.ap-northeast-2.prod.dems.dex.lambda.aws.dev
+    flow: xtls-rprx-vision
     client-fingerprint: chrome
     reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
+      public-key: DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE
+      short-id: e04a526b0b09c765
   - name: '俄罗斯  YouTube@小青科学网_1'
     udp: true
     type: vless
@@ -391,31 +1600,33 @@ proxies:
     reality-opts:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
-  - name: '荷兰  YouTube@小青科学网_3'
+  - name: '美国  YouTube@小青科学网_169'
+    udp: true
+    type: trojan
+    server: bestcdn0.868863.xyz
+    port: 8443
+    password: 028680bb-4438-4884-b512-f35499f14214
+    sni: 17980953443275.682637.xyz
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /ahyrtuyjykl
+      headers:
+        Host: 17980953442990.682637.xyz
+  - name: '乌克兰  YouTube@小青科学网'
     udp: true
     type: vless
-    server: 76574ct.nl8.h1clayd.click
+    server: 91.196.163.185
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
     tls: true
-    servername: 76574ct.nl8.h1clayd.click
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-      short-id: 2ca59bdc5121f921
-  - name: '德国  YouTube@小青科学网_27'
-    udp: true
-    type: vless
-    server: 153.56.231.178
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: random
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: '西班牙  YouTube@小青科学网_5'
+    servername: uk1.connectsuite.org
+    network: ws
+    ws-opts:
+      path: /cdn-cgi/ws
+      headers:
+        Host: uk1.connectsuite.org
+  - name: '美国  YouTube@小青科学网_23'
     udp: true
     type: vless
     server: 196.196.148.227
@@ -423,89 +1634,52 @@ proxies:
     uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
     tls: true
     servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: chrome
     reality-opts:
       public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
       short-id: 5d790b096b251cd7
-  - name: '德国  YouTube@小青科学网_4'
+  - name: '美国  YouTube@小青科学网_25'
     udp: true
     type: vless
-    server: 212.2.34.190
+    server: 196.196.148.187
     port: 443
-    uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
     tls: true
-    servername: 3f5607t.nl16.dunmore.icu
+    servername: 33999at.de22.hopnode.icu
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+      short-id: 217d9020b82aa769
+  - name: '德国  YouTube@小青科学网_10'
+    udp: true
+    type: vless
+    server: 199.19.77.70
+    port: 443
+    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+    tls: true
+    servername: da1c91t.es2.hopnode.icu
     flow: xtls-rprx-vision
     client-fingerprint: firefox
     reality-opts:
-      public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-      short-id: 9efb5271d6c5a1c1
-  - name: '德国  YouTube@小青科学网_3'
+      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+      short-id: 495b02e4ce9bacd3
+  - name: '美国  YouTube@小青科学网_248'
     udp: true
     type: vless
-    server: leviko-de3481.shopingggg.ir
+    server: 172.66.193.56
     port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
     tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
+    servername: xx.jimobenpao.com
     client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_19'
-    udp: true
-    type: vless
-    server: 201.34.142.108
-    port: 443
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    tls: true
-    servername: 201.34.142.108
-    client-fingerprint: chrome
-    network: xhttp
-    xhttp-opts:
-      path: /assets/nlrelay01/
-      mode: auto
-  - name: '美国  YouTube@小青科学网_8'
-    udp: true
-    type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2053
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981129121835.206352.xyz
-    skip-cert-verify: false
+    alpn:
+      - http/1.1
     network: ws
     ws-opts:
-      path: /agraeabtegrrh
+      path: /
       headers:
-        Host: 17981129128311.206352.xyz
-  - name: '德国  YouTube@小青科学网_5'
-    udp: true
-    type: vless
-    server: 170.62.194.103
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '德国  YouTube@小青科学网_9'
-    udp: true
-    type: vless
-    server: 170.62.194.102
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_18'
+        Host: xx.jimobenpao.com
+  - name: '美国  YouTube@小青科学网_17'
     udp: true
     type: vless
     server: 112.121.184.194
@@ -513,113 +1687,36 @@ proxies:
     uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
     tls: true
     servername: cloudflare.com
-    client-fingerprint: chrome
+    client-fingerprint: firefox
     reality-opts:
       public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
       short-id: 9c131dce
-  - name: '俄罗斯  YouTube@小青科学网_4'
-    udp: true
-    type: vless
-    server: 91.132.190.191
-    port: 443
-    uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
-    tls: true
-    servername: www.wildberries.ru
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-      short-id: 793396d68d218397
-  - name: '美国  YouTube@小青科学网_207'
+  - name: '美国  YouTube@小青科学网_87'
     udp: true
     type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2096
+    server: bestcdn3.868863.xyz
+    port: 2083
     password: 69bbd9b6-fbcf-4e9f-a8d7-9bfe317f64f6
-    sni: 17981154066484.206353.xyz
+    sni: 17981154061464.206353.xyz
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: /agrbniuh
       headers:
-        Host: 17981154069880.206353.xyz
-  - name: '未知  YouTube@小青科学网_9'
-    udp: true
-    type: trojan
-    server: bestcdn0.868863.xyz
-    port: 2053
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981035736800.682637.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ahyrtuyjykl
-      headers:
-        Host: 17981035732993.682637.xyz
-  - name: '芬兰  YouTube@小青科学网_4'
+        Host: 17981154069916.206353.xyz
+  - name: '俄罗斯  YouTube@小青科学网_7'
     udp: true
     type: vless
-    server: 6eceedt.tr2.safetunn.shop
+    server: 45.15.179.54
     port: 443
-    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
     tls: true
-    servername: 6eceedt.tr2.safetunn.shop
-    flow: xtls-rprx-vision
+    servername: bdc5a0t.lt4.h1clayd.click
+    client-fingerprint: firefox
     reality-opts:
-      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-      short-id: 35743ad235e9b7aa
-  - name: '未知  YouTube@小青科学网_1'
-    udp: true
-    type: trojan
-    server: 99.cdn.aewe.de
-    port: 2083
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981129127790.206355.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /videomuaawe
-      headers:
-        Host: 17981129125068.206355.xyz
-  - name: '芬兰  YouTube@小青科学网_3'
-    udp: true
-    type: vless
-    server: 6eceedt.tr2.safetunn.shop
-    port: 443
-    uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    tls: true
-    servername: 6eceedt.tr2.safetunn.shop
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-      short-id: 35743ad235e9b7aa
-  - name: '美国  YouTube@小青科学网_26'
-    udp: true
-    type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2087
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981129124592.168381.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /tianboephth
-      headers:
-        Host: 17981129123424.168381.xyz
-  - name: '美国  YouTube@小青科学网_50'
-    udp: true
-    type: vless
-    server: leviko-de3481.shopingggg.ir
-    port: 443
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    tls: true
-    servername: anytype.io
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: eb3f70d5c2adb308
-  - name: '美国  YouTube@小青科学网_47'
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - name: '美国  YouTube@小青科学网_38'
     udp: true
     type: vless
     server: 112.121.184.194
@@ -627,36 +1724,37 @@ proxies:
     uuid: 3f66a75b-bea0-4ff7-9f3e-292186dea758
     tls: true
     servername: cloudflare.com
-    client-fingerprint: firefox
+    client-fingerprint: qq
     reality-opts:
       public-key: Ar36unLg6MCbFSnbEoGRdgK9kgIH4p4GE5KYxRpg7DE
       short-id: 9c131dce
-  - name: '芬兰  YouTube@小青科学网_1'
-    udp: true
-    type: vless
-    server: 6eceedt.tr2.safetunn.shop
-    port: 443
-    uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    tls: true
-    servername: 6eceedt.tr2.safetunn.shop
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-      short-id: 35743ad235e9b7aa
-  - name: '美国  YouTube@小青科学网_9'
+  - name: '未知  YouTube@小青科学网_5'
     udp: true
     type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2087
+    server: 99.cdn.aewe.de
+    port: 2083
     password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981129121843.206355.xyz
+    sni: 17981129126563.206356.xyz
     skip-cert-verify: false
     network: ws
     ws-opts:
-      path: /videomuaawe
+      path: /dmusicmuaawe
       headers:
-        Host: 17981129122330.206355.xyz
+        Host: 17981129125891.206356.xyz
+  - name: '美国  YouTube@小青科学网_288'
+    udp: true
+    type: vless
+    server: cloudflare.182682.xyz
+    port: 443
+    uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    tls: true
+    servername: xx.jimobenpao.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: xx.jimobenpao.com
   - name: '以色列  YouTube@小青科学网'
     udp: true
     type: vless
@@ -670,30 +1768,31 @@ proxies:
     reality-opts:
       public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
       short-id: 217d9020b82aa769
-  - name: '荷兰  YouTube@小青科学网_8'
+  - name: '俄罗斯  YouTube@小青科学网_8'
     udp: true
     type: vless
-    server: 76574ct.nl8.h1clayd.click
+    server: 45.15.179.54
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
     tls: true
-    servername: 76574ct.nl8.h1clayd.click
-    client-fingerprint: safari
+    servername: bdc5a0t.lt4.h1clayd.click
+    client-fingerprint: firefox
     reality-opts:
-      public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-      short-id: 2ca59bdc5121f921
-  - name: '美国  YouTube@小青科学网_48'
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: 0b7a02ad3ef5b4e3
+  - name: '美国  YouTube@小青科学网_24'
     udp: true
     type: vless
-    server: cdn.dobrotogether.fun
+    server: 194.147.173.117
     port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
+    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
     tls: true
-    servername: cdn.dobrotogether.fun
-    client-fingerprint: chrome
+    servername: uk1.connectsuite.org
     network: ws
     ws-opts:
-      path: /session-ws
+      path: /cdn-cgi/ws
+      headers:
+        Host: uk1.connectsuite.org
   - name: '以色列  YouTube@小青科学网_1'
     udp: true
     type: vless
@@ -707,290 +1806,20 @@ proxies:
     reality-opts:
       public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
       short-id: 217d9020b82aa769
-  - name: '西班牙  YouTube@小青科学网_1'
+  - name: '德国  YouTube@小青科学网_6'
     udp: true
     type: vless
-    server: 196.196.148.227
+    server: 212.2.34.190
     port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
     tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: '以色列  YouTube@小青科学网_2'
-    udp: true
-    type: vless
-    server: 109.66.98.82
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    servername: a5f590g.nl9.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-      short-id: fc8e5fe34703dbb7
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 929bd1552ca3
-  - name: '美国  YouTube@小青科学网_71'
-    udp: true
-    type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2096
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17980953449688.206353.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /agrbniuh
-      headers:
-        Host: 17980953445995.206353.xyz
-  - name: '荷兰  YouTube@小青科学网_9'
-    udp: true
-    type: vless
-    server: 109.66.98.131
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    servername: 55661dt.nl26.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-  - name: '美国  YouTube@小青科学网_14'
-    udp: true
-    type: trojan
-    server: bestcdn0.868863.xyz
-    port: 2087
-    password: 028680bb-4438-4884-b512-f35499f14214
-    sni: 17981129123632.682637.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /ahyrtuyjykl
-      headers:
-        Host: 17981129124747.682637.xyz
-  - name: '美国  YouTube@小青科学网_24'
-    udp: true
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: '美国  YouTube@小青科学网_67'
-    udp: true
-    type: vless
-    server: 196.196.148.227
-    port: 443
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    tls: true
-    servername: 6d0d3ct.se5.h1clayd.shop
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-  - name: '德国  YouTube@小青科学网_8'
-    udp: true
-    type: vless
-    server: 199.19.77.70
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    tls: true
-    servername: da1c91t.es2.hopnode.icu
+    servername: 3f5607t.nl16.dunmore.icu
     flow: xtls-rprx-vision
     client-fingerprint: firefox
     reality-opts:
-      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-      short-id: 495b02e4ce9bacd3
-  - name: '波兰  YouTube@小青科学网_3'
-    udp: true
-    type: vless
-    server: 212.2.39.52
-    port: 443
-    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-    tls: true
-    servername: 8d3887t.nl25.h1clayd.shop
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-      short-id: 3c32e1d148f1b29c
-  - name: '美国  YouTube@小青科学网_66'
-    udp: true
-    type: vless
-    server: 194.147.173.117
-    port: 443
-    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-    tls: true
-    servername: uk1.connectsuite.org
-    network: ws
-    ws-opts:
-      path: /cdn-cgi/ws
-      headers:
-        Host: uk1.connectsuite.org
-  - name: '美国  YouTube@小青科学网_43'
-    udp: true
-    type: vless
-    server: 196.196.148.187
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    tls: true
-    servername: 33999at.de22.hopnode.icu
-    flow: xtls-rprx-vision
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-      short-id: 217d9020b82aa769
-  - name: '美国  YouTube@小青科学网_37'
-    udp: true
-    type: vless
-    server: 172.67.251.135
-    port: 8443
-    uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-    tls: true
-    servername: shshjsidi.pages.dev
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: shshjsidi.pages.dev
-  - name: node-68
-    udp: true
-    type: vmess
-    server: 176.126.194.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  - name: '荷兰  YouTube@小青科学网_2'
-    udp: true
-    type: vless
-    server: 196.196.148.187
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    tls: true
-    servername: 33999at.de22.hopnode.icu
-    flow: xtls-rprx-vision
-    client-fingerprint: random
-    reality-opts:
-      public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
-      short-id: 217d9020b82aa769
-  - name: '美国  YouTube@小青科学网_358'
-    udp: true
-    type: vless
-    server: 172.64.83.172
-    port: 2087
-    uuid: 40a6146d-c4e3-4e2d-87e4-ab5ad161ecce
-    tls: true
-    servername: shshjsidi.pages.dev
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: shshjsidi.pages.dev
-  - name: node-72
-    udp: true
-    type: vmess
-    server: 173.232.182.96
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    servername: xmfhlpy.com
-    skip-cert-verify: false
-  - name: '美国  YouTube@小青科学网_49'
-    udp: true
-    type: vless
-    server: 13.141.51.162
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    servername: 55661dt.nl9.hopnode.icu
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: e1fe01eaac657173
-  - name: '乌克兰  YouTube@小青科学网_2'
-    udp: true
-    type: vless
-    server: 91.196.163.185
-    port: 443
-    uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-    tls: true
-    servername: uk1.connectsuite.org
-    network: ws
-    ws-opts:
-      path: /cdn-cgi/ws
-      headers:
-        Host: uk1.connectsuite.org
-  - name: '美国  YouTube@小青科学网_78'
-    udp: true
-    type: trojan
-    server: bestcdn1.868863.xyz
-    port: 2096
-    password: 147ef36b-c61b-4dc4-a141-26c3c02b0263
-    sni: 17971601848047.206353.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /agrbniuh
-      headers:
-        Host: 17971601844726.206353.xyz
-  - name: '波兰  YouTube@小青科学网_7'
-    udp: true
-    type: vless
-    server: 199.19.77.70
-    port: 443
-    uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-    tls: true
-    servername: da1c91t.es2.hopnode.icu
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-      short-id: 495b02e4ce9bacd3
-  - name: '芬兰  YouTube@小青科学网_2'
-    udp: true
-    type: vless
-    server: 164.5.225.144
-    port: 443
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    tls: true
-    servername: a5f590g.nl9.hopnode.icu
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
-      short-id: fc8e5fe34703dbb7
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 929bd1552ca3
-  - name: '荷兰  YouTube@小青科学网_5'
-    udp: true
-    type: vless
-    server: 717252g.nl8.h1clayd.click
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    tls: true
-    servername: 717252g.nl8.h1clayd.click
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU
-      short-id: d3bd772514c87d28
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 204adda7e3da
-  - name: '俄罗斯  YouTube@小青科学网_8'
+      public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+      short-id: 9efb5271d6c5a1c1
+  - name: '俄罗斯  YouTube@小青科学网_4'
     udp: true
     type: vless
     server: 45.15.179.54
@@ -1002,174 +1831,303 @@ proxies:
     reality-opts:
       public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
       short-id: 0b7a02ad3ef5b4e3
+  - name: '印度  YouTube@小青科学网'
+    udp: true
+    type: vless
+    server: 87.229.48.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    servername: cloudflare.com
+    flow: xtls-rprx-vision
+    client-fingerprint: random
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
   - name: 节点选择
     type: select
     proxies:
       - 自动选择
       - DIRECT
-      - '美国  YouTube@小青科学网'
-      - '美国  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_21'
-      - '美国  YouTube@小青科学网_11'
-      - '德国  YouTube@小青科学网'
-      - '德国  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_28'
-      - '荷兰  YouTube@小青科学网_6'
-      - '美国  YouTube@小青科学网_20'
-      - '德国  YouTube@小青科学网_7'
-      - '美国  YouTube@小青科学网_1'
-      - '波兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_46'
-      - '美国  YouTube@小青科学网_56'
-      - '美国  YouTube@小青科学网_3'
-      - '波兰  YouTube@小青科学网_4'
-      - '未知  YouTube@小青科学网_30'
-      - '拉脱维亚  YouTube@小青科学网'
-      - '波兰  YouTube@小青科学网'
-      - '美国  YouTube@小青科学网_206'
-      - '德国  YouTube@小青科学网_6'
-      - '俄罗斯  YouTube@小青科学网_9'
-      - '日本  YouTube@小青科学网_1'
-      - '未知  YouTube@小青科学网_29'
-      - '波兰  YouTube@小青科学网_1'
-      - '未知  YouTube@小青科学网_26'
-      - '德国  YouTube@小青科学网_1'
-      - '荷兰  YouTube@小青科学网_1'
-      - '芬兰  YouTube@小青科学网'
-      - '俄罗斯  YouTube@小青科学网_1'
-      - '荷兰  YouTube@小青科学网_3'
-      - '德国  YouTube@小青科学网_27'
-      - '西班牙  YouTube@小青科学网_5'
-      - '德国  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_313'
       - '德国  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_19'
-      - '美国  YouTube@小青科学网_8'
-      - '德国  YouTube@小青科学网_5'
+      - '德国  YouTube@小青科学网_21'
+      - '美国  YouTube@小青科学网_247'
+      - '美国  YouTube@小青科学网_164'
       - '德国  YouTube@小青科学网_9'
-      - '美国  YouTube@小青科学网_18'
-      - '俄罗斯  YouTube@小青科学网_4'
-      - '美国  YouTube@小青科学网_207'
-      - '未知  YouTube@小青科学网_9'
-      - '芬兰  YouTube@小青科学网_4'
-      - '未知  YouTube@小青科学网_1'
-      - '芬兰  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_26'
-      - '美国  YouTube@小青科学网_50'
-      - '美国  YouTube@小青科学网_47'
-      - '芬兰  YouTube@小青科学网_1'
-      - '美国  YouTube@小青科学网_9'
-      - '以色列  YouTube@小青科学网'
-      - '荷兰  YouTube@小青科学网_8'
-      - '美国  YouTube@小青科学网_48'
-      - '以色列  YouTube@小青科学网_1'
-      - '西班牙  YouTube@小青科学网_1'
-      - '以色列  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_71'
-      - '荷兰  YouTube@小青科学网_9'
-      - '美国  YouTube@小青科学网_14'
-      - '美国  YouTube@小青科学网_24'
-      - '美国  YouTube@小青科学网_67'
-      - '德国  YouTube@小青科学网_8'
-      - '波兰  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_66'
-      - '美国  YouTube@小青科学网_43'
-      - '美国  YouTube@小青科学网_37'
-      - node-68
-      - '荷兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_358'
-      - node-72
-      - '美国  YouTube@小青科学网_49'
-      - '乌克兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_78'
+      - '未知  YouTube@小青科学网_24'
+      - '德国  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_315'
+      - '德国  YouTube@小青科学网_1'
+      - '芬兰  YouTube@小青科学网_11'
+      - '未知  YouTube@小青科学网_20'
+      - '美国  YouTube@小青科学网_277'
       - '波兰  YouTube@小青科学网_7'
-      - '芬兰  YouTube@小青科学网_2'
+      - '波兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_69'
+      - '美国  YouTube@小青科学网_3'
+      - '美国  YouTube@小青科学网_261'
+      - '美国  YouTube@小青科学网_268'
+      - '美国  YouTube@小青科学网_192'
+      - '美国  YouTube@小青科学网_241'
+      - '美国  YouTube@小青科学网_298'
+      - '美国  YouTube@小青科学网_97'
+      - '荷兰  YouTube@小青科学网_16'
+      - '德国  YouTube@小青科学网_22'
+      - '美国  YouTube@小青科学网_16'
+      - '美国  YouTube@小青科学网_310'
+      - '美国  YouTube@小青科学网_301'
+      - '美国  YouTube@小青科学网_8'
+      - '未知  YouTube@小青科学网_28'
+      - '美国  YouTube@小青科学网_60'
+      - '美国  YouTube@小青科学网_253'
+      - '拉脱维亚  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_245'
+      - '芬兰  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_257'
+      - '德国  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_40'
+      - '美国  YouTube@小青科学网_273'
+      - '美国  YouTube@小青科学网_311'
+      - '美国  YouTube@小青科学网_290'
+      - '未知  YouTube@小青科学网_29'
+      - '芬兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_283'
+      - '荷兰  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_275'
+      - '未知  YouTube@小青科学网_31'
+      - node-50
+      - '荷兰  YouTube@小青科学网_6'
+      - '荷兰  YouTube@小青科学网_7'
+      - '荷兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_270'
+      - '波兰  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_291'
+      - '美国  YouTube@小青科学网_308'
+      - '美国  YouTube@小青科学网_276'
+      - '美国  YouTube@小青科学网_105'
+      - '西班牙  YouTube@小青科学网_1'
+      - '未知  YouTube@小青科学网_27'
+      - '德国  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_238'
+      - '美国  YouTube@小青科学网_6'
+      - '美国  YouTube@小青科学网_9'
+      - '美国  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_5'
+      - '德国  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_10'
+      - '美国  YouTube@小青科学网_246'
+      - '美国  YouTube@小青科学网_185'
+      - '美国  YouTube@小青科学网_190'
+      - '未知  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_196'
+      - '德国  YouTube@小青科学网_28'
+      - '美国  YouTube@小青科学网_191'
+      - '德国  YouTube@小青科学网_11'
+      - '美国  YouTube@小青科学网_187'
+      - '荷兰  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_194'
+      - '美国  YouTube@小青科学网_4'
+      - node-87
+      - '美国  YouTube@小青科学网_188'
+      - '未知  YouTube@小青科学网_30'
+      - '芬兰  YouTube@小青科学网_1'
+      - '美国  YouTube@小青科学网_183'
+      - '美国  YouTube@小青科学网_29'
+      - '波兰  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_39'
+      - '美国  YouTube@小青科学网_42'
+      - '波兰  YouTube@小青科学网_3'
+      - '日本  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_198'
+      - '芬兰  YouTube@小青科学网_3'
+      - '美国  YouTube@小青科学网_259'
+      - '美国  YouTube@小青科学网_186'
+      - '美国  YouTube@小青科学网_195'
+      - '美国  YouTube@小青科学网_19'
+      - '巴西  YouTube@小青科学网_5'
+      - '西班牙  YouTube@小青科学网_2'
+      - node-106
+      - '美国  YouTube@小青科学网_11'
+      - node-108
+      - '美国  YouTube@小青科学网_289'
+      - '美国  YouTube@小青科学网_189'
+      - '荷兰  YouTube@小青科学网_1'
+      - '俄罗斯  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_157'
+      - '俄罗斯  YouTube@小青科学网_5'
+      - '美国  YouTube@小青科学网_114'
+      - '美国  YouTube@小青科学网_123'
+      - '美国  YouTube@小青科学网_165'
+      - '日本  YouTube@小青科学网'
       - '荷兰  YouTube@小青科学网_5'
+      - '芬兰  YouTube@小青科学网_5'
+      - '韩国  YouTube@小青科学网'
+      - '俄罗斯  YouTube@小青科学网_1'
+      - '美国  YouTube@小青科学网_169'
+      - '乌克兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_23'
+      - '美国  YouTube@小青科学网_25'
+      - '德国  YouTube@小青科学网_10'
+      - '美国  YouTube@小青科学网_248'
+      - '美国  YouTube@小青科学网_17'
+      - '美国  YouTube@小青科学网_87'
+      - '俄罗斯  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_38'
+      - '未知  YouTube@小青科学网_5'
+      - '美国  YouTube@小青科学网_288'
+      - '以色列  YouTube@小青科学网'
       - '俄罗斯  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网_24'
+      - '以色列  YouTube@小青科学网_1'
+      - '德国  YouTube@小青科学网_6'
+      - '俄罗斯  YouTube@小青科学网_4'
+      - '印度  YouTube@小青科学网'
   - name: 自动选择
     type: url-test
     url: 'http://www.gstatic.com/generate_204'
     interval: 300
     tolerance: 50
     proxies:
-      - '美国  YouTube@小青科学网'
-      - '美国  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_21'
-      - '美国  YouTube@小青科学网_11'
-      - '德国  YouTube@小青科学网'
-      - '德国  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_28'
-      - '荷兰  YouTube@小青科学网_6'
-      - '美国  YouTube@小青科学网_20'
-      - '德国  YouTube@小青科学网_7'
-      - '美国  YouTube@小青科学网_1'
-      - '波兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_46'
-      - '美国  YouTube@小青科学网_56'
-      - '美国  YouTube@小青科学网_3'
-      - '波兰  YouTube@小青科学网_4'
-      - '未知  YouTube@小青科学网_30'
-      - '拉脱维亚  YouTube@小青科学网'
-      - '波兰  YouTube@小青科学网'
-      - '美国  YouTube@小青科学网_206'
-      - '德国  YouTube@小青科学网_6'
-      - '俄罗斯  YouTube@小青科学网_9'
-      - '日本  YouTube@小青科学网_1'
-      - '未知  YouTube@小青科学网_29'
-      - '波兰  YouTube@小青科学网_1'
-      - '未知  YouTube@小青科学网_26'
-      - '德国  YouTube@小青科学网_1'
-      - '荷兰  YouTube@小青科学网_1'
-      - '芬兰  YouTube@小青科学网'
-      - '俄罗斯  YouTube@小青科学网_1'
-      - '荷兰  YouTube@小青科学网_3'
-      - '德国  YouTube@小青科学网_27'
-      - '西班牙  YouTube@小青科学网_5'
-      - '德国  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_313'
       - '德国  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_19'
-      - '美国  YouTube@小青科学网_8'
-      - '德国  YouTube@小青科学网_5'
+      - '德国  YouTube@小青科学网_21'
+      - '美国  YouTube@小青科学网_247'
+      - '美国  YouTube@小青科学网_164'
       - '德国  YouTube@小青科学网_9'
-      - '美国  YouTube@小青科学网_18'
-      - '俄罗斯  YouTube@小青科学网_4'
-      - '美国  YouTube@小青科学网_207'
-      - '未知  YouTube@小青科学网_9'
-      - '芬兰  YouTube@小青科学网_4'
-      - '未知  YouTube@小青科学网_1'
-      - '芬兰  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_26'
-      - '美国  YouTube@小青科学网_50'
-      - '美国  YouTube@小青科学网_47'
-      - '芬兰  YouTube@小青科学网_1'
-      - '美国  YouTube@小青科学网_9'
-      - '以色列  YouTube@小青科学网'
-      - '荷兰  YouTube@小青科学网_8'
-      - '美国  YouTube@小青科学网_48'
-      - '以色列  YouTube@小青科学网_1'
-      - '西班牙  YouTube@小青科学网_1'
-      - '以色列  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_71'
-      - '荷兰  YouTube@小青科学网_9'
-      - '美国  YouTube@小青科学网_14'
-      - '美国  YouTube@小青科学网_24'
-      - '美国  YouTube@小青科学网_67'
-      - '德国  YouTube@小青科学网_8'
-      - '波兰  YouTube@小青科学网_3'
-      - '美国  YouTube@小青科学网_66'
-      - '美国  YouTube@小青科学网_43'
-      - '美国  YouTube@小青科学网_37'
-      - node-68
-      - '荷兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_358'
-      - node-72
-      - '美国  YouTube@小青科学网_49'
-      - '乌克兰  YouTube@小青科学网_2'
-      - '美国  YouTube@小青科学网_78'
+      - '未知  YouTube@小青科学网_24'
+      - '德国  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_315'
+      - '德国  YouTube@小青科学网_1'
+      - '芬兰  YouTube@小青科学网_11'
+      - '未知  YouTube@小青科学网_20'
+      - '美国  YouTube@小青科学网_277'
       - '波兰  YouTube@小青科学网_7'
-      - '芬兰  YouTube@小青科学网_2'
+      - '波兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_69'
+      - '美国  YouTube@小青科学网_3'
+      - '美国  YouTube@小青科学网_261'
+      - '美国  YouTube@小青科学网_268'
+      - '美国  YouTube@小青科学网_192'
+      - '美国  YouTube@小青科学网_241'
+      - '美国  YouTube@小青科学网_298'
+      - '美国  YouTube@小青科学网_97'
+      - '荷兰  YouTube@小青科学网_16'
+      - '德国  YouTube@小青科学网_22'
+      - '美国  YouTube@小青科学网_16'
+      - '美国  YouTube@小青科学网_310'
+      - '美国  YouTube@小青科学网_301'
+      - '美国  YouTube@小青科学网_8'
+      - '未知  YouTube@小青科学网_28'
+      - '美国  YouTube@小青科学网_60'
+      - '美国  YouTube@小青科学网_253'
+      - '拉脱维亚  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_245'
+      - '芬兰  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_257'
+      - '德国  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_40'
+      - '美国  YouTube@小青科学网_273'
+      - '美国  YouTube@小青科学网_311'
+      - '美国  YouTube@小青科学网_290'
+      - '未知  YouTube@小青科学网_29'
+      - '芬兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_283'
+      - '荷兰  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_275'
+      - '未知  YouTube@小青科学网_31'
+      - node-50
+      - '荷兰  YouTube@小青科学网_6'
+      - '荷兰  YouTube@小青科学网_7'
+      - '荷兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_270'
+      - '波兰  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_291'
+      - '美国  YouTube@小青科学网_308'
+      - '美国  YouTube@小青科学网_276'
+      - '美国  YouTube@小青科学网_105'
+      - '西班牙  YouTube@小青科学网_1'
+      - '未知  YouTube@小青科学网_27'
+      - '德国  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_238'
+      - '美国  YouTube@小青科学网_6'
+      - '美国  YouTube@小青科学网_9'
+      - '美国  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_5'
+      - '德国  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_10'
+      - '美国  YouTube@小青科学网_246'
+      - '美国  YouTube@小青科学网_185'
+      - '美国  YouTube@小青科学网_190'
+      - '未知  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_196'
+      - '德国  YouTube@小青科学网_28'
+      - '美国  YouTube@小青科学网_191'
+      - '德国  YouTube@小青科学网_11'
+      - '美国  YouTube@小青科学网_187'
+      - '荷兰  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_194'
+      - '美国  YouTube@小青科学网_4'
+      - node-87
+      - '美国  YouTube@小青科学网_188'
+      - '未知  YouTube@小青科学网_30'
+      - '芬兰  YouTube@小青科学网_1'
+      - '美国  YouTube@小青科学网_183'
+      - '美国  YouTube@小青科学网_29'
+      - '波兰  YouTube@小青科学网_4'
+      - '美国  YouTube@小青科学网_39'
+      - '美国  YouTube@小青科学网_42'
+      - '波兰  YouTube@小青科学网_3'
+      - '日本  YouTube@小青科学网_2'
+      - '美国  YouTube@小青科学网_198'
+      - '芬兰  YouTube@小青科学网_3'
+      - '美国  YouTube@小青科学网_259'
+      - '美国  YouTube@小青科学网_186'
+      - '美国  YouTube@小青科学网_195'
+      - '美国  YouTube@小青科学网_19'
+      - '巴西  YouTube@小青科学网_5'
+      - '西班牙  YouTube@小青科学网_2'
+      - node-106
+      - '美国  YouTube@小青科学网_11'
+      - node-108
+      - '美国  YouTube@小青科学网_289'
+      - '美国  YouTube@小青科学网_189'
+      - '荷兰  YouTube@小青科学网_1'
+      - '俄罗斯  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_157'
+      - '俄罗斯  YouTube@小青科学网_5'
+      - '美国  YouTube@小青科学网_114'
+      - '美国  YouTube@小青科学网_123'
+      - '美国  YouTube@小青科学网_165'
+      - '日本  YouTube@小青科学网'
       - '荷兰  YouTube@小青科学网_5'
+      - '芬兰  YouTube@小青科学网_5'
+      - '韩国  YouTube@小青科学网'
+      - '俄罗斯  YouTube@小青科学网_1'
+      - '美国  YouTube@小青科学网_169'
+      - '乌克兰  YouTube@小青科学网'
+      - '美国  YouTube@小青科学网_23'
+      - '美国  YouTube@小青科学网_25'
+      - '德国  YouTube@小青科学网_10'
+      - '美国  YouTube@小青科学网_248'
+      - '美国  YouTube@小青科学网_17'
+      - '美国  YouTube@小青科学网_87'
+      - '俄罗斯  YouTube@小青科学网_7'
+      - '美国  YouTube@小青科学网_38'
+      - '未知  YouTube@小青科学网_5'
+      - '美国  YouTube@小青科学网_288'
+      - '以色列  YouTube@小青科学网'
       - '俄罗斯  YouTube@小青科学网_8'
+      - '美国  YouTube@小青科学网_24'
+      - '以色列  YouTube@小青科学网_1'
+      - '德国  YouTube@小青科学网_6'
+      - '俄罗斯  YouTube@小青科学网_4'
+      - '印度  YouTube@小青科学网'
 rules:
   - 'GEOIP,CN,DIRECT'
   - 'MATCH,节点选择'
